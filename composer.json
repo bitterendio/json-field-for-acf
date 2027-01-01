@@ -29,7 +29,10 @@
     }
   },
   "scripts": {
-    "lint": "phpcs",
+    "lint": [
+      "@php -r \"is_dir('.cache') || mkdir('.cache');\"",
+      "phpcs"
+    ],
     "format": "phpcbf",
     "analyse": "phpstan analyse --memory-limit=1G",
     "test": "phpunit -c phpunit-unit.xml",
