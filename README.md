@@ -42,6 +42,10 @@ WP_URL=$(npm run -s env -- url) npm run test:e2e
 `scripts/build.sh` creates `dist/json-field-for-acf.zip`.
 To update the bundled editor, change the `jsoneditor` version in `package.json` and run `npm run vendor`.
 
+## Support
+
+The plugin is free. If it saved you some work, you can [buy me a coffee](https://buymeacoffee.com/rozklad).
+
 ## License
 
 GPL-3.0-or-later. Versions before 1.0 were released under MIT.
