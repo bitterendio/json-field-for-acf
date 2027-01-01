@@ -1,0 +1,42 @@
+.json-field-for-acf__editor {
+	height: 360px;
+	min-height: 160px;
+	overflow: hidden;
+	resize: vertical;
+}
+
+.json-field-for-acf .jsoneditor {
+	border-color: #2c3338;
+}
+
+.json-field-for-acf .jsoneditor-menu {
+	background-color: #2c3338;
+	border-bottom-color: #2c3338;
+}
+
+/* wp-admin styles form controls globally, the editor needs its own. */
+.json-field-for-acf .jsoneditor-menu button {
+	min-height: 0;
+}
+
+.json-field-for-acf textarea.jsoneditor-text {
+	min-height: 0;
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+}
+
+.json-field-for-acf-warning {
+	color: #b32d2e;
+}
+
+.json-field-for-acf .jsoneditor-search input {
+	width: 120px;
+	min-height: 0;
+	height: 20px;
+	padding: 0 2px;
+	border: 0;
+	box-shadow: none;
+	font-size: 13px;
+	line-height: 20px;
+}
