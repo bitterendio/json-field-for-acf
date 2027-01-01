@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       JSON Field for ACF
- * Plugin URI:        https://github.com/bitterendio/json-field-for-acf
+ * Plugin URI:        https://github.com/rozklad/json-field-for-acf
  * Description:       Adds a JSON field type with a visual editor to Advanced Custom Fields and Secure Custom Fields.
  * Version:           1.0.0
  * Requires at least: 6.2

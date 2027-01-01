@@ -41,7 +41,7 @@ Pass the value to JavaScript:
 
 = Source code =
 
-Development happens on [GitHub](https://github.com/bitterendio/json-field-for-acf). The bundled editor is [jsoneditor](https://github.com/josdejong/jsoneditor) 10.4.3 by Jos de Jong, licensed under Apache 2.0. Its readable source is at [github.com/josdejong/jsoneditor/tree/v10.4.3](https://github.com/josdejong/jsoneditor/tree/v10.4.3).
+Development happens on [GitHub](https://github.com/rozklad/json-field-for-acf). The bundled editor is [jsoneditor](https://github.com/josdejong/jsoneditor) 10.4.3 by Jos de Jong, licensed under Apache 2.0. Its readable source is at [github.com/josdejong/jsoneditor/tree/v10.4.3](https://github.com/josdejong/jsoneditor/tree/v10.4.3).
 
 JSON Field for ACF is an independent plugin. It is not affiliated with or endorsed by the makers of Advanced Custom Fields or Secure Custom Fields.
 
@@ -84,7 +84,7 @@ The same as `get_field()`: a JSON string by default, plain JSON when the return 
 
 = Where do I report a problem? =
 
-On [GitHub](https://github.com/bitterendio/json-field-for-acf/issues) or in the support forum. This is a free time project, so please be patient.
+On [GitHub](https://github.com/rozklad/json-field-for-acf/issues) or in the support forum. This is a free time project, so please be patient.
 
 == Screenshots ==
 
