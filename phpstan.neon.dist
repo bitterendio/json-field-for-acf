@@ -1,0 +1,11 @@
+parameters:
+	level: 6
+	tmpDir: .cache/phpstan
+	paths:
+		- json-field-for-acf.php
+		- src
+	scanFiles:
+		- vendor/php-stubs/acf-pro-stubs/acf-pro-stubs.php
+	ignoreErrors:
+		# Field arrays have no fixed shape in ACF.
+		- identifier: missingType.iterableValue

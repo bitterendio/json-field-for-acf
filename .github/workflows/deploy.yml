@@ -1,0 +1,24 @@
+name: Deploy to wordpress.org
+
+# Needs the SVN_USERNAME and SVN_PASSWORD secrets, available after the plugin is approved.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check that the tag matches the plugin version
+        run: |
+          grep -q "^ \* Version: *${GITHUB_REF_NAME#v}$" json-field-for-acf.php
+          grep -q "^Stable tag: ${GITHUB_REF_NAME#v}$" readme.txt
+      - uses: 10up/action-wordpress-plugin-deploy@stable
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: json-field-for-acf
